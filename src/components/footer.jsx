@@ -12,8 +12,8 @@ function footer() {
                     <div>
                         <img src={logoWhite} alt="" />
                         <p className='my-10 text-white'>
-                            Copyright © 2020 Landify UI Kit.<br />
-                            All rights reserved.
+                            สร้างโดย Chanatip Tonngern - Civil Engineer & Front-End Developer<br />
+                            © 2025 Nexcent Landing Page. สำหรับการศึกษาเท่านั้น
                         </p>
                         <ul className='flex mb-5 md:flex-row'>
                             <li className='mr-[1rem]'><a className='text-white text-[1.5rem]' href='#'><FaInstagram /></a></li>
